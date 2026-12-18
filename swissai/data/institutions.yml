@@ -1,0 +1,67 @@
+# Geographic index derived from affiliations published in the member roster
+# and the institutions credited on project pages. It describes research
+# relationships, not legal partnerships. Each relationship is differently
+# described and must not be promoted without verification.
+# relation: members = home institutions of listed Swiss AI Members.
+# relation: projects = institutions credited on a highlighted Large Project.
+# relation: leadership = institutional leadership of the Initiative.
+groups:
+  - country: Switzerland
+    blurb: The academic, clinical and computational foundation of the Initiative.
+    institutions:
+      - { name: ETH Zurich, region: "Zurich", relation: "leadership, members" }
+      - { name: EPFL, region: "Lausanne", relation: "leadership, members & projects" }
+      - { name: University of Zurich, region: "Zurich", relation: "members & projects" }
+      - { name: University of Geneva, region: "Geneva", relation: "members & projects" }
+      - { name: University of Basel, region: "Basel", relation: "members" }
+      - { name: University of Bern, region: "Bern", relation: "members" }
+      - { name: University of Lausanne, region: "Lausanne", relation: "members" }
+      - { name: University Hospital Zurich, region: "Zurich", relation: "members" }
+      - { name: University Hospital Basel, region: "Basel", relation: "members" }
+      - { name: CHUV, region: "Lausanne", relation: "members", url: "https://www.chuv.ch" }
+      - { name: Geneva University Hospitals, region: "Geneva", relation: "members" }
+      - { name: IDSIA, region: "Lugano / Ticino", relation: "members" }
+      - { name: "SUPSI-IDSIA (LEON)", region: "Ticino", relation: "members" }
+      - { name: HES-SO, region: "French-speaking Switzerland", relation: "members" }
+      - { name: Hochschule Luzern, region: "Lucerne", relation: "members" }
+      - { name: MeteoSwiss, region: "Switzerland", relation: "members" }
+      - { name: SDSC, region: "Zurich & Lausanne", relation: "members" }
+      - { name: USI & EOC, region: "Ticino", relation: "members" }
+  - country: Austria
+    blurb: Academic researchers in the member network.
+    institutions:
+      - { name: IST Austria, region: "Klosterneuburg", relation: "members" }
+  - country: Canada
+    blurb: Research collaboration across global language models and learning systems.
+    institutions:
+      - { name: University of Toronto & Vector Institute, region: "Toronto", relation: "members & projects" }
+  - country: Germany
+    blurb: Open-data and machine-learning expertise in the member network.
+    institutions:
+      - { name: LAION e.V., region: "Hamburg", relation: "members" }
+      - { name: Forschungszentrum Jülich, region: "Jülich", relation: "members" }
+      - { name: Helmholtz-Zentrum Hereon, region: "Geesthacht", relation: "members" }
+      - { name: University of Jena, region: "Jena", relation: "members" }
+      - { name: Technical University of Munich, region: "Munich", relation: "members" }
+  - country: Israel
+    blurb: Academic research connected to the member network.
+    institutions:
+      - { name: Technion, region: "Haifa", relation: "members" }
+  - country: Italy
+    blurb: Academic research connected to the member network.
+    institutions:
+      - { name: SISSA, region: "Trieste", relation: "members" }
+  - country: Singapore
+    blurb: Global-language research collaboration.
+    institutions:
+      - { name: National University of Singapore, region: "Singapore", relation: "members & projects" }
+  - country: United Kingdom
+    blurb: Academic research connected to the member network.
+    institutions:
+      - { name: University of Cambridge, region: "Cambridge", relation: "members" }
+  - country: United States
+    blurb: Research collaboration on multimodal learning and foundation models.
+    institutions:
+      - { name: Stanford University, region: "Stanford, CA", relation: "members" }
+      - { name: Massachusetts Institute of Technology, region: "Cambridge, MA", relation: "projects" }
+      - { name: New York University, region: "New York, NY", relation: "projects" }

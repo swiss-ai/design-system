@@ -1,0 +1,7 @@
+{{ $id := .id | default "section-heading" }}
+<div class="section-heading">
+  {{ with .eyebrow }}<p class="label-text">{{ . }}</p>{{ end }}
+  <h2 id="{{ $id }}">{{ .title }}</h2>
+  {{ with .intro }}<p class="lead-text">{{ . }}</p>{{ end }}
+  {{ with .action }}<a class="section-action" href="{{ .url }}">{{ .label }}<span aria-hidden="true"> ↗</span></a>{{ end }}
+</div>

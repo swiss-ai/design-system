@@ -1,0 +1,23 @@
+<header class="site-header">
+  <div class="container">
+    <div class="header-content">
+      <a class="logo" href="{{ "/" | relURL }}" aria-label="Swiss AI Initiative home">
+        <span class="logo-mark" aria-hidden="true">SAI</span>
+        <span class="logo-text">SWISS AI</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-navigation" aria-label="Main">
+        <ul>
+          {{ range (slice "people" "projects" "collaboration" "impact" "events") }}
+            <li><a href="{{ printf "/%s/" . | relURL }}"{{ if eq $.Section . }} aria-current="page"{{ end }}>{{ . | humanize }}</a></li>
+          {{ end }}
+          <li><a href="{{ "/industry/" | relURL }}"{{ if eq $.Section "industry" }} aria-current="page"{{ end }}>Industry</a></li>
+          <li class="nav-publications"><a href="{{ "/publications/" | relURL }}"{{ if eq $.Section "publications" }} aria-current="page"{{ end }}>Publications</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>

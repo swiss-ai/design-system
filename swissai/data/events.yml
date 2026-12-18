@@ -1,0 +1,48 @@
+# Event data is deliberately free of unverified dates and venues.
+# Populate the note with confirmed programme details as they become available.
+events:
+  - title: 4th Large Project Call
+    tag: Open call
+    dateLabel: "3 August — 14 September 2026"
+    location: Online application
+    description: "Compute hours on Alps to advance open science in core foundation-model research and application areas of critical societal importance."
+    action: Call information
+    url: "https://www.swiss-ai.org/compute-grants"
+    external: true
+    featured: true
+  - title: Swiss AI Industry Connect
+    tag: Industry collaboration
+    dateLabel: "Programme to be announced"
+    location: "Hosted by Swisscom · details to be confirmed"
+    description: "A forum connecting Swiss AI research with industry expertise, applications and collaboration opportunities."
+    action: Related impact story
+    url: /impact/
+    external: false
+    featured: true
+  - title: SME Circle Meet-Ups
+    tag: SME community
+    dateLabel: "At AI+X Summit, AMLD and online"
+    location: In person & online
+    description: "Educational resources, updates on openly available models, and conversations focused on practical adoption by SMEs."
+    action: Explore the SME Circle
+    url: /industry/
+    external: false
+    featured: true
+  - title: 3rd Open-Source LLM Builders Summit
+    tag: Research community
+    dateLabel: "Past community gathering"
+    location: Open research community
+    description: "A gathering for the community building open-source language models, their tools and research practices."
+    action: Summit page on swiss-ai.org
+    url: "https://www.swiss-ai.org/3rd-open-source-llm-builders"
+    external: true
+    featured: false
+  - title: 2nd Open-Source LLM Builders Summit
+    tag: Research community
+    dateLabel: "Past community gathering"
+    location: Open research community
+    description: "Community dialogue on the evolving landscape of open model research and global collaboration."
+    action: Read the community insight
+    url: "https://www.swiss-ai.org/community-insights"
+    external: true
+    featured: false

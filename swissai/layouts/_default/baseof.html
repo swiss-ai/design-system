@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale | default "en" }}" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#EAF5F8">
+  <meta name="description" content="{{ .Description | default site.Params.description }}">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>{{ if .IsHome }}{{ site.Title }} — Open science, shared capability{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;600;900&amp;family=Geist+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  {{ range (slice "tokens" "reset" "base" "typography" "layout" "components" "utilities") }}
+    <link rel="stylesheet" href="{{ printf "/css/%s.css" . | relURL }}">
+  {{ end }}
+  <link rel="stylesheet" href="{{ "/css/pages.css" | relURL }}">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script src="{{ "/js/main.js" | relURL }}" defer></script>
+  {{ block "head" . }}{{ end }}
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  {{ partial "header.html" . }}
+  <main id="main-content">
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+</body>
+</html>

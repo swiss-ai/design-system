@@ -1,0 +1,125 @@
+# Swiss AI Members, transcribed from https://www.swiss-ai.org/swiss-ai-members
+# Membership denotes a recipient of a Small or Large compute grant.
+# Names and institutional affiliations are as published by the Initiative.
+groups:
+  - label: "A–M"
+    people:
+      - { name: "Alessandro Laio", institution: "SISSA" }
+      - { name: "Alexandre Alahi", institution: "EPFL" }
+      - { name: "Andreas Tolias", institution: "Stanford University" }
+      - { name: "André Rubbia", institution: "ETH Zurich" }
+      - { name: "April Wang", institution: "ETH Zurich" }
+      - { name: "Benedikt Soja", institution: "ETH Zurich" }
+      - { name: "Bruno Correia", institution: "EPFL" }
+      - { name: "Catherine De Wolf", institution: "ETH Zurich" }
+      - { name: "Christian Holz", institution: "ETH Zurich" }
+      - { name: "Dan Alistarh", institution: "IST Austria" }
+      - { name: "Davide Scaramuzza", institution: "University of Zurich" }
+      - { name: "Dorina Thanou", institution: "EPFL" }
+      - { name: "Ekaterina Krymova", institution: "SDSC" }
+      - { name: "Fan Shi", institution: "National University of Singapore" }
+      - { name: "Francis Engelmann", institution: "ETH Zurich" }
+      - { name: "Frédéric Kaplan", institution: "EPFL" }
+      - { name: "Gioele La Manno", institution: "EPFL" }
+      - { name: "Gunnar Rätsch", institution: "ETH Zurich" }
+      - { name: "Jeffrey Huang", institution: "EPFL" }
+      - { name: "Jürg Alexander Schiffmann", institution: "EPFL" }
+      - { name: "Kjell Jorner", institution: "ETH Zurich" }
+      - { name: "Loris Roveda", institution: "SUPSI-IDSIA (LEON)" }
+      - { name: "Marc Pouly", institution: "Hochschule Luzern" }
+      - { name: "Martin Jaggi", institution: "EPFL" }
+      - { name: "Mary-Anne Hartley", institution: "EPFL" }
+      - { name: "Michael Krauthammer", institution: "University of Zurich" }
+      - { name: "Michele Ceriotti", institution: "EPFL" }
+      - { name: "Mohamed Bentires-Alj", institution: "University Hospital Basel" }
+      - { name: "Alexander Mathis", institution: "EPFL" }
+      - { name: "Amir Zamir", institution: "EPFL" }
+      - { name: "Andreas Wicki", institution: "University Hospital Zurich" }
+      - { name: "Aniko Hannak", institution: "University of Zurich" }
+      - { name: "Ashton Anderson", institution: "University of Toronto" }
+      - { name: "Berend Smit", institution: "EPFL" }
+      - { name: "Bryan Low", institution: "National University of Singapore" }
+      - { name: "Charlotte Bunne", institution: "EPFL" }
+      - { name: "Christoph Schuhmann", institution: "LAION e.V." }
+      - { name: "Daphne Bavelier", institution: "University of Geneva" }
+      - { name: "Davide Sgalaberna", institution: "ETH Zurich" }
+      - { name: "Ece Ozkan Elsen", institution: "University of Basel" }
+      - { name: "Elliott Ash", institution: "ETH Zurich" }
+      - { name: "Florent Krzakala", institution: "EPFL" }
+      - { name: "Francois Fleuret", institution: "University of Geneva" }
+      - { name: "Gianmarco Mengaldo", institution: "National University of Singapore" }
+      - { name: "Giuseppe Carleo", institution: "EPFL" }
+      - { name: "Imanol Schlag", institution: "ETH Zurich" }
+      - { name: "Jenia Jitsev", institution: "LAION & Forschungszentrum Jülich" }
+      - { name: "Katrin Beyer", institution: "EPFL" }
+      - { name: "Konrad Schindler", institution: "ETH Zurich" }
+      - { name: "Mackenzie Mathis", institution: "EPFL" }
+      - { name: "Marco Hutter", institution: "ETH Zurich" }
+      - { name: "Martin Schrimpf", institution: "EPFL" }
+      - { name: "Mathieu Salzmann", institution: "SDSC" }
+      - { name: "Michael Moor", institution: "ETH Zurich" }
+      - { name: "Michele Vallisneri", institution: "ETH Zurich" }
+      - { name: "Mrinmaya Sachan", institution: "ETH Zurich" }
+      - { name: "Alexander Navarini", institution: "University of Basel & University Hospital Basel" }
+      - { name: "Andreas Krause", institution: "ETH Zurich" }
+      - { name: "Andrei Kucharavy", institution: "HES-SO" }
+      - { name: "Antoine Bosselut", institution: "EPFL" }
+      - { name: "Bart Deplancke", institution: "EPFL" }
+      - { name: "Bjoern Menze", institution: "University of Zurich" }
+      - { name: "Caglar Gulcehre", institution: "EPFL" }
+      - { name: "Christian Cyron", institution: "Helmholtz-Zentrum Hereon" }
+      - { name: "Colin Raffel", institution: "University of Toronto & Vector Institute" }
+      - { name: "David Atienza", institution: "EPFL" }
+      - { name: "Devis Tuia", institution: "EPFL" }
+      - { name: "Edoardo Charbon", institution: "EPFL" }
+      - { name: "Emmanuel Abbé", institution: "EPFL" }
+      - { name: "Florian Tramer", institution: "ETH Zurich" }
+      - { name: "Francois Marechal", institution: "EPFL" }
+      - { name: "Gianvito Grasso", institution: "IDSIA" }
+      - { name: "Guglielmo Mazzola", institution: "University of Zurich" }
+      - { name: "Jean Louis Raisaro", institution: "CHUV" }
+      - { name: "Julia Vogt", institution: "ETH Zurich" }
+      - { name: "Kevin Jablonka", institution: "University of Jena" }
+      - { name: "Lenka Zdeborova", institution: "EPFL" }
+      - { name: "Marc Pollefeys", institution: "ETH Zurich" }
+      - { name: "Maria Brbic", institution: "EPFL" }
+      - { name: "Martin Vechev", institution: "ETH Zurich" }
+      - { name: "Menna El-Assady", institution: "ETH Zurich" }
+      - { name: "Michal Kosinski", institution: "Stanford University" }
+      - { name: "Mitchell Levesque", institution: "University Hospital Zurich" }
+  - label: "N–Z"
+    people:
+      - { name: "Niao He", institution: "ETH Zurich" }
+      - { name: "Olivier Muller", institution: "CHUV" }
+      - { name: "Pamela Delgado", institution: "HES-SO" }
+      - { name: "Pascal Fua", institution: "EPFL" }
+      - { name: "Philippe Schwaller", institution: "EPFL" }
+      - { name: "Robert Kaczmarczyk", institution: "LAION & TUM" }
+      - { name: "Roland Aydin", institution: "Helmholtz-Zentrum Hereon" }
+      - { name: "Siddhartha Mishra", institution: "ETH Zurich" }
+      - { name: "Stelian Coros", institution: "ETH Zurich" }
+      - { name: "Thomas Hofmann", institution: "ETH Zurich" }
+      - { name: "Torsten Hoefler", institution: "ETH Zurich" }
+      - { name: "Volkan Cevher", institution: "EPFL" }
+      - { name: "Oliver Fuhrer", institution: "MeteoSwiss" }
+      - { name: "Omer Dzemali", institution: "University Hospital Zurich" }
+      - { name: "Paolo Favaro", institution: "University of Bern" }
+      - { name: "Petar Tsankov", institution: "LatticeFlow AI" }
+      - { name: "Phillip Isola", institution: "MIT" }
+      - { name: "Robert Katzschmann", institution: "ETH Zurich" }
+      - { name: "Saining Xie", institution: "New York University" }
+      - { name: "Siyu Tang", institution: "ETH Zurich" }
+      - { name: "Tanja Käser", institution: "EPFL" }
+      - { name: "Titus Neupert", institution: "University of Zurich" }
+      - { name: "Valentina Boeva", institution: "ETH Zurich" }
+      - { name: "Olivier Michielin", institution: "Geneva University Hospitals" }
+      - { name: "Or Litany", institution: "Technion" }
+      - { name: "Pascal Frossard", institution: "EPFL" }
+      - { name: "Philipp Fürnstahl", institution: "University of Zurich" }
+      - { name: "Rico Sennrich", institution: "University of Zurich" }
+      - { name: "Robert West", institution: "EPFL" }
+      - { name: "Sebastian Schemm", institution: "University of Cambridge" }
+      - { name: "Stefania Rizzo", institution: "USI & EOC" }
+      - { name: "Thomas Frauenfelder", institution: "University Hospital Zurich" }
+      - { name: "Tom Beucler", institution: "University of Lausanne" }
+      - { name: "Vincent Kaufmann", institution: "EPFL" }

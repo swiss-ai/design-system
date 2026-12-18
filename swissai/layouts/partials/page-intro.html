@@ -1,0 +1,8 @@
+<div class="page-intro">
+  <div class="container">
+    {{ if .Params.parent }}<a class="back-link" href="{{ .Params.parentURL | default (cond (eq .Section "projects") "/projects/" "/") | relURL }}"><span aria-hidden="true">← </span>{{ .Params.parent }}</a>{{ end }}
+    <p class="label-text">{{ .Params.eyebrow | default (printf "%s · Swiss AI Initiative" .Section) }}</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="lead-text">{{ . }}</p>{{ end }}
+  </div>
+</div>

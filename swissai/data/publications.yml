@@ -1,0 +1,124 @@
+# Representative selection transcribed from https://www.swiss-ai.org/publications
+# The source page carries the full and most recent list. This curated library
+# focuses on connecting public research to projects and themes.
+entries:
+  - title: "Apertus: Democratizing Open and Compliant LLMs for Global Language Environments"
+    authors: "Apertus Project, Alejandro Hernández-Cano, Alexander Hägele, et al."
+    year: 2025
+    theme: Language models
+    paper: "https://arxiv.org/abs/2509.14233"
+  - title: "INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge"
+    authors: "Angelika Romanou, Negar Foroutan, Anna Sotnikova, et al."
+    year: 2024
+    theme: Multilingualism
+    paper: "https://arxiv.org/abs/2411.19799"
+  - title: "Revisiting Multilingual Data Mixtures in Language Model Pretraining"
+    authors: "Negar Foroutan, Paul Teiletche, Ayush Kumar Tarun, et al."
+    year: 2025
+    theme: Multilingualism
+    paper: "https://arxiv.org/abs/2510.25947"
+  - title: "Parity-Aware Byte-Pair Encoding: Improving Cross-lingual Fairness in Tokenization"
+    authors: "Negar Foroutan, Clara Meister, Debjit Paul, et al."
+    year: "2025"
+    theme: Multilingualism
+    paper: "https://arxiv.org/abs/2508.04796"
+  - title: "ConLID: Supervised Contrastive Learning for Low-Resource Language Identification"
+    authors: "Negar Foroutan, Jakhongir Saydaliev, Ye Eun Kim, et al."
+    year: 2025
+    theme: Multilingualism
+    paper: "https://arxiv.org/abs/2506.15304"
+  - title: "Tailoring Chatbots for Higher Education: Some Insights and Experiences"
+    authors: "Gerd Kortemeyer"
+    year: 2025
+    theme: Education
+    paper: "https://arxiv.org/abs/2409.06717"
+  - title: "Rethinking Visual Intelligence: Insights from Video Pretraining"
+    authors: "Pablo Acuaviva, Aram Davtyan, Mariam Hassan, et al."
+    year: 2025
+    theme: Multimodal learning
+    paper: "https://arxiv.org/abs/2510.24448"
+  - title: "From Generation to Generalization: Emergent Few-Shot Learning in Video Diffusion Models"
+    authors: "Pablo Acuaviva, Aram Davtyan, Mariam Hassan, et al."
+    year: 2025
+    theme: Multimodal learning
+    paper: "https://arxiv.org/abs/2506.07280"
+  - title: "FlexTok: Resampling Images into 1D Token Sequences of Flexible Length"
+    authors: "Roman Bachmann, Jesse Allardice, David Mizrahi, et al."
+    year: 2025
+    theme: Multimodal learning
+    paper: "https://arxiv.org/abs/2502.13967"
+  - title: "Towards Fully FP8 GEMM LLM Training at Scale"
+    authors: "Alejandro Hernández-Cano, Dhia Garbaya, Imanol Schlag, et al."
+    year: "2025"
+    theme: Training systems
+    paper: "https://arxiv.org/abs/2505.20524"
+  - title: "Quartet: Native FP4 Training Can Be Optimal for Large Language Models"
+    authors: "Roberto L. Castro, Andrei Panferov, Soroush Tabesh, et al."
+    year: 2025
+    theme: Training systems
+    paper: "https://arxiv.org/abs/2505.14669"
+  - title: "Mixtera: A Data Plane for Foundation Model Training"
+    authors: "Maximilian Böther, Xiaozhe Yao, Tolga Kerimoglu, et al."
+    year: 2025
+    theme: Training systems
+    paper: "https://arxiv.org/abs/2502.19790"
+  - theme: "Training systems"
+    title: "URLs Help, Topics Guide: Understanding Metadata Utility in LLM Training"
+    authors: "Dongyang Fan, Vinko Sabolčec, and Martin Jaggi"
+    year: 2025
+    paper: "https://arxiv.org/abs/2505.16570"
+  - title: "Can Performant LLMs Be Ethical? Quantifying the Impact of Web Crawling Opt-Outs"
+    authors: "Dongyang Fan, Vinko Sabolčec, Matin Ansaripour, et al."
+    year: 2025
+    theme: Responsible AI
+    paper: "https://arxiv.org/abs/2504.06219"
+  - title: "Improving Large Language Model Safety with Contrastive Representation Learning"
+    authors: "Samuel Simko, Mrinmaya Sachan, Bernhard Schölkopf, et al."
+    year: 2025
+    theme: Responsible AI
+    paper: "https://arxiv.org/abs/2506.11938"
+  - title: "RadVLM: A Multitask Conversational Vision-Language Model for Radiology"
+    authors: "Nicolas Deperrois, Hidetoshi Matsuo, Samuel Ruipérez-Campillo, et al."
+    year: "2025"
+    theme: Clinical AI
+    paper: "https://arxiv.org/abs/2502.03333"
+  - title: "Towards Foundation Models for Critical Care Time Series"
+    authors: "Manuel Burger, Fedor Sergeev, Malte Londschien, et al."
+    year: 2024
+    theme: Clinical AI
+    paper: "https://arxiv.org/abs/2411.16346"
+  - title: "Finetuning a weather foundation model with lightweight decoders for unseen physical processes"
+    authors: "Fanny Lehmann, Firat Ozdemir, Benedikt Soja, Torsten Hoefler, Siddhartha Mishra, and Sebastian Schemm"
+    year: 2025
+    theme: Climate & weather
+    paper: "https://arxiv.org/abs/2506.19088"
+  - title: "Building machine learning limited area models: kilometer-scale weather forecasting in realistic settings"
+    authors: "Simon Adamov, Joel Oskarsson, Leif Denby, Tomas Landelius, Kasper Hintz, Simon Christiansen, et al."
+    year: 2025
+    theme: Climate & weather
+    paper: "https://arxiv.org/abs/2504.09340"
+  - title: "GGPT: Geometry-Grounded Point Transformer"
+    authors: "Yutong Chen, Yiming Wang, Xucong Zhang, Sergey Prokudin, and Siyu Tang"
+    year: 2026
+    theme: Vision & robotics
+    note: "CVPR"
+  - title: "DepthSplat: Connecting Gaussian Splatting and Depth"
+    authors: "Haofei Xu, Songyou Peng, Fangjinhua Wang, et al."
+    year: 2025
+    theme: Vision & robotics
+    paper: "https://arxiv.org/abs/2410.13862"
+  - title: "Beyond outliers: A study of optimizers under quantization"
+    authors: "Georgios Vlassis, Saleh Ashkboos, Alexandra Volkova, Torsten Hoefler, Dan Alistarh"
+    year: 2025
+    theme: Training systems
+    paper: "https://arxiv.org/abs/2509.23500"
+  - title: "Alps: A Versatile Research Infrastructure"
+    authors: "Maxime Martinasso, Mark Klein, and Thomas C. Schulthess"
+    year: 2025
+    theme: Infrastructure
+    paper: "https://arxiv.org/abs/2507.02404"
+  - title: "Evolving HPC Services to Enable ML Workloads on HPE Cray EX"
+    authors: "Stefano Schuppli, Fawzi Mohamed, Henrique Mendonça, et al."
+    year: 2025
+    theme: Infrastructure
+    paper: "https://arxiv.org/abs/2507.01880"

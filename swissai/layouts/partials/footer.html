@@ -1,0 +1,45 @@
+<footer class="site-footer">
+  <div class="container section">
+    <div class="footer-grid">
+      <div class="site-brand">
+        <a class="logo footer-logo" href="{{ "/" | relURL }}">
+          <span class="logo-text">SWISS-AI.ORG</span>
+        </a>
+        <p class="footer-tagline">Open science.<br>Open infrastructure.<br>Shared capability.</p>
+        <p class="footer-partner-note">An initiative of the Swiss National AI Institute, a partnership between the ETH AI Center and the EPFL AI Center. Enabled with CSCS on Alps.</p>
+        <div class="institution-wordmarks" aria-label="Institutional partners">
+          <span>ETH AI Center</span><span>EPFL AI Center</span>
+        </div>
+      </div>
+      <div class="footer-nav-column">
+        <h2 class="footer-nav-heading">The initiative</h2>
+        <ul>
+          <li><a href="{{ "/" | relURL }}#about">About Swiss AI</a></li>
+          <li><a href="{{ "/people/" | relURL }}">People &amp; expertise</a></li>
+          <li><a href="{{ "/projects/" | relURL }}">Projects &amp; outputs</a></li>
+          <li><a href="{{ "/collaboration/" | relURL }}">International network</a></li>
+        </ul>
+      </div>
+      <div class="footer-nav-column">
+        <h2 class="footer-nav-heading">Make connections</h2>
+        <ul>
+          <li><a href="{{ "/impact/" | relURL }}">Impact stories</a></li>
+          <li><a href="{{ "/events/" | relURL }}">Events &amp; community</a></li>
+          <li><a href="{{ "/industry/" | relURL }}">Industry partnerships</a></li>
+          <li><a href="mailto:{{ site.Params.industryEmail }}">{{ site.Params.industryEmail }}</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-illustration-band" aria-hidden="true">
+    <img class="footer-illustration" src="{{ "/icons/footer-architecture.svg" | relURL }}" alt="" width="1200" height="200" loading="lazy">
+  </div>
+  <div class="container footer-bottom">
+    <p class="footer-legal">© {{ now.Format "2006" }} {{ site.Params.copyright }}</p>
+    <nav class="footer-legal-links" aria-label="Reference material">
+      <a href="{{ "/publications/" | relURL }}">Publications</a>
+      <a href="{{ site.Params.mainSiteURL }}">Official website</a>
+      <a href="{{ "/about/" | relURL }}">About this site</a>
+    </nav>
+  </div>
+</footer>

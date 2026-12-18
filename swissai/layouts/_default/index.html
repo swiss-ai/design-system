@@ -1,0 +1,98 @@
+{{ define "main" }}
+  <section class="hero hero-home" aria-labelledby="hero-heading">
+    <div class="container">
+      <div class="hero-content">
+        <p class="hero-wordmark apertus-logo" aria-hidden="true">SWISS-AI.ORG</p>
+        <p class="label-text">The Swiss AI Initiative · Since December 2023</p>
+        <h1 id="hero-heading">Open AI research.<br>Shared capability.</h1>
+        <p class="lead-text">A nationwide, open-science effort building foundation models and public research infrastructure — connecting the people, projects and partnerships behind them.</p>
+        <div class="hero-buttons">
+          <a class="button button--filled" href="{{ "/projects/" | relURL }}">Explore the research</a>
+          <a class="button button--outlined" href="{{ "/people/" | relURL }}">Meet the community</a>
+        </div>
+        <dl class="hero-stats">
+          <div class="hero-stat"><dt class="caption">Researchers across<br>the community</dt><dd class="value">2'616</dd></div>
+          <div class="hero-stat"><dt class="caption">AI-focused professors connected</dt><dd class="value">117</dd></div>
+          <div class="hero-stat"><dt class="caption">Academic institutions<br>(in Switzerland)</dt><dd class="value">16</dd></div>
+          <div class="hero-stat"><dt class="caption">Strategic partners<br>and industry members</dt><dd class="value">35</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="call-banner" aria-label="Official call information">
+    <div class="container">
+      <div class="call-banner-content">
+        <div><p class="eyebrow">Official call listing · 4th Large Project Call</p><p class="call-banner-title">Bring ambitious open AI research to life on Alps.</p></div>
+        <div class="call-banner-meta"><p>Applications open 3 August 2026<br><strong>Deadline 14 September 2026</strong></p><a class="button button--filled" href="{{ site.Params.computeGrantsURL }}">Call information<span aria-hidden="true"> ↗</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="intro-grid">
+        <div>
+          <p class="label-text">One initiative. A connected research landscape.</p>
+          <h2 id="about-heading">Making Switzerland’s AI research visible — and usable.</h2>
+        </div>
+        <div class="flow-text">
+          <p>The Swiss AI Initiative is the largest open-science / open-source effort for AI foundation models worldwide, supported by an initial investment of more than 10 million GPU hours on Alps and a 20 million CHF grant from the ETH Domain.</p>
+          <p>It brings public investment, scientific expertise and open technical infrastructure together. Explore the specialists who lead the work, the evidence they deliver, the institutions that collaborate, and the ways this research reaches society and industry.</p>
+        </div>
+      </div>
+      <div class="feature-strip home-feature-strip">
+        <article class="feature-card"><span class="feature-number">01</span><h3>People &amp; expertise</h3><p>Meet research leads and member institutions. Find who is working on what, and where their expertise lives.</p><a class="details-link" href="{{ "/people/" | relURL }}">Explore the people<span aria-hidden="true"> →</span></a></article>
+        <article class="feature-card"><span class="feature-number">02</span><h3>Projects &amp; outputs</h3><p>Understand the problem and output behind each project. Find papers, reported evidence and responsible teams.</p><a class="details-link" href="{{ "/projects/" | relURL }}">View the projects<span aria-hidden="true"> →</span></a></article>
+        <article class="feature-card"><span class="feature-number">03</span><h3>Global collaboration</h3><p>Explore the institutions behind the research, and open the project map to discover connections across Switzerland and beyond.</p><a class="details-link" href="{{ "/collaboration/" | relURL }}">See the network<span aria-hidden="true"> →</span></a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-wash" aria-labelledby="projects-heading">
+    <div class="container">
+      {{ partial "section-heading.html" (dict "id" "projects-heading" "eyebrow" "Selected Large Projects" "title" "Ideas in. Open research out." "intro" "Behind every model and paper is a team solving a specific problem. Follow the research from its purpose to its people and its evidence.") }}
+      <div class="project-grid">
+        {{ range hugo.Data.projects.projects }}{{ partial "project-card.html" . }}{{ end }}
+      </div>
+      <div class="section-footnote"><a class="button button--tonal" href="{{ "/projects/" | relURL }}">All project summaries</a></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="impact-heading">
+    <div class="container">
+      <div class="split-layout">
+        <div class="split-content">
+          <p class="label-text">Impact in Switzerland &amp; beyond</p>
+          <h2 id="impact-heading">Research is only the beginning.</h2>
+          <p class="lead-text">Open models, clinical research, educational resources and conversations with industry turn public research investment into shared capability.</p>
+          <a class="button button--outlined mt-24" href="{{ "/impact/" | relURL }}">Read the impact stories</a>
+        </div>
+        <div class="split-media">
+          <div class="news-cards">
+            {{ range (first 2 hugo.Data.impact.stories) }}
+              <article class="card card--outlined news-card impact-preview">
+                <span class="theme-tag">{{ .tag }}</span>
+                <h3>{{ .title }}</h3>
+                <p>{{ .description }}</p>
+                <a class="details-link" href="{{ .link | relURL }}#{{ .slug }}">Read the story<span aria-hidden="true"> →</span></a>
+              </article>
+            {{ end }}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-technical network-preview" aria-labelledby="network-heading">
+    <div class="container">
+      <p class="label-text">A network built to connect</p>
+      <h2 id="network-heading">Swiss at its core.<br>International by design.</h2>
+      <div class="network-summary">
+        <div class="network-callout"><p class="stat-number">9</p><p class="mono-label">Countries represented in this research directory</p></div>
+        <div><p class="lead-text">From research teams at ETH and EPFL to clinical and public institutions across Switzerland — complemented by collaborators in Europe, North America and Asia.</p><p>Member affiliations and highlighted-project institutions distinguish research collaboration from formal, separately managed partnerships.</p><a class="details-link" href="{{ "/collaboration/" | relURL }}">Open the institution directory<span aria-hidden="true"> →</span></a></div>
+        <div class="card card--elevated map-card"><p class="eyebrow">Interactive resource on swiss-ai.org</p><h3>Explore the research connections.</h3><p>The official Project Map reveals how Large Projects connect across institutions, methods and domains.</p><a class="button button--filled-dark" href="{{ site.Params.projectMapURL }}">Open Project Map<span aria-hidden="true"> ↗</span></a></div>
+      </div>
+    </div>
+  </section>
+{{ end }}

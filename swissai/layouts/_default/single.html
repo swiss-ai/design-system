@@ -1,0 +1,21 @@
+{{ define "main" }}
+  {{ partial "page-intro.html" . }}
+  {{ if eq .Section "projects" }}
+    {{ range hugo.Data.projects.projects }}{{ if eq .slug $.File.BaseFileName }}
+    <section class="project-detail">
+      <div class="container">
+        <div class="project-summary-grid"><div class="project-summary-card card"><span class="status-label">Project stage</span><p class="status-value">{{ .stage }}</p><p>As documented in this research summary; outputs and release status evolve.</p></div><div class="project-summary-card card"><span class="status-label">Research themes</span><div class="theme-list">{{ range .themes }}<span class="theme-tag">{{ . }}</span>{{ end }}</div><p>An interdisciplinary project funded through a Swiss AI Large Project Call.</p></div></div>
+        <div class="project-narrative"><div class="project-main">
+          <section aria-labelledby="problem-heading"><p class="label-text">01 · The problem</p><h2 id="problem-heading">Why this research matters.</h2><p class="lead-text">{{ .problem }}</p></section>
+          <section aria-labelledby="output-heading"><p class="label-text">02 · Delivered output</p><h2 id="output-heading">What the work contributes.</h2><p>{{ .output }}</p></section>
+          <section aria-labelledby="evidence-heading"><p class="label-text">03 · Evidence</p><h2 id="evidence-heading">Follow the research evidence.</h2><p>{{ .evidence }}</p>{{ if .resources }}<h3>Project resources</h3><ul class="resource-list">{{ range .resources }}<li><a href="{{ .url }}">{{ .label }}</a><span aria-hidden="true"> ↗</span></li>{{ end }}</ul>{{ else }}<div class="editorial-note">Project-maintained model, demo, code and documentation links can be added here once verified by the responsible team.</div>{{ end }}</section>
+        </div>
+        <aside class="project-team" aria-labelledby="team-heading"><p class="label-text">The responsible team</p><h2 id="team-heading">Leadership &amp; collaboration.</h2><p>Investigators named on the official Large Projects summary.</p><ul class="team-list">{{ range .leaders }}<li><span class="team-avatar" aria-hidden="true">PI</span><div><strong>{{ .name }}</strong><span>{{ .institution }}</span></div></li>{{ end }}</ul><div class="project-invite"><h3>Conduct related research?</h3><p>The Project Map shows related investigators and methods across the initiative.</p><a class="details-link" href="{{ $.Site.Params.projectMapURL }}">Explore the research network<span aria-hidden="true"> ↗</span></a></div></aside></div>
+      </div>
+    </section>
+    {{ end }}{{ end }}
+    <div class="container project-back"><a class="button button--outlined" href="{{ "/projects/" | relURL }}"><span aria-hidden="true">← </span>All projects</a><a class="button button--text" href="{{ "/publications/" | relURL }}">All supported publications<span aria-hidden="true"> →</span></a></div>
+  {{ else }}
+    <article class="container page-content flow-text">{{ .Content }}</article>
+  {{ end }}
+{{ end }}

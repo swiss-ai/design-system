@@ -1,0 +1,12 @@
+<article class="card card--outlined project-card">
+  <div class="card-body">
+    <p class="eyebrow">{{ .eyebrow }}</p>
+    <h3 class="card-title"><a href="{{ printf "/projects/%s/" .slug | relURL }}">{{ .title }}</a></h3>
+    <p class="card-text">{{ .description }}</p>
+    <p class="project-leads">{{ range (first 2 .leaders) }}{{ .name }} · {{ .institution }}<br>{{ end }}<span>and partnering research institutions</span></p>
+    <div class="theme-list">
+      {{ range (.themes | first 2) }}<span class="theme-tag">{{ . }}</span>{{ end }}
+    </div>
+    <a class="details-link" href="{{ printf "/projects/%s/" .slug | relURL }}">Problem, output &amp; team<span aria-hidden="true"> →</span></a>
+  </div>
+</article>

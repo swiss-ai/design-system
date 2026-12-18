@@ -1,0 +1,45 @@
+# SPDX-License-Identifier: Apache-2.0
+# Swiss AI Initiative — Hugo relaunch prototype
+# Built on the swiss-ai.org design system (see design-system/ in the repo root).
+
+baseURL = "https://www.swiss-ai.org/"
+title = "Swiss AI Initiative"
+locale = "en"
+minVersion = "0.172.3"
+taxonomies = {}
+defaultContentLanguage = "en"
+
+# Official site channels kept in sync with the current Wix website.
+[params]
+  description = "The Swiss AI Initiative is the largest open science / open source effort for AI foundation models worldwide — an initiative of the Swiss National AI Institute, a partnership between the ETH AI Center and the EPFL AI Center."
+  # Wordmark rendered in the header; replace with official logo SVG when available.
+  wordmark = "SWISS-AI.ORG"
+  # Official channels kept in sync with the current Wix site.
+  mainSiteURL = "https://www.swiss-ai.org"
+  projectMapURL = "https://www.swiss-ai.org/swiss-ai-projects"
+  computeGrantsURL = "https://www.swiss-ai.org/compute-grants"
+  membersURL = "https://www.swiss-ai.org/swiss-ai-members"
+  publicationsURL = "https://www.swiss-ai.org/publications"
+  industryEmail = "industry@swiss-ai.org"
+  copyright = "ETH AI Center & EPFL AI Center"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+# No taxonomies yet — people↔project connections are modelled through
+# front matter fields and the data/ directory instead.
+disableKinds = ["taxonomy", "term", "tag", "category", "RSS", "sitemap"]
+
+[pagination]
+  pagerSize = 24
+
+[mediaTypes]
+  [mediaTypes."text/markdown"]
+    suffixes = ["md"]
+
+[outputs]
+  home = ["HTML"]
+  page = ["HTML"]
+  section = ["HTML"]

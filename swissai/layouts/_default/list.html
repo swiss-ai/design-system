@@ -1,0 +1,75 @@
+{{ define "main" }}
+  {{ partial "page-intro.html" . }}
+  {{ if .Content }}<div class="container page-intro-body flow-text">{{ .Content }}</div>{{ end }}
+  {{ if eq .Section "people" }}
+    <section class="section section-wash" aria-labelledby="contact-heading">
+      <div class="container">
+        {{ partial "section-heading.html" (dict "id" "contact-heading" "title" "Start with the work. Find the right connection." "intro" "Different needs connect to different parts of the initiative. These routes keep responsibility and context clear.") }}
+        <div class="guidance-grid">
+          <article class="card card--outlined"><div class="card-body"><p class="theme-tag">Research &amp; expertise</p><h3>Project leadership</h3><p>The official Large Project summaries name principal investigators across ETH, EPFL and collaborating institutions. Start with a topic to reach the responsible research team.</p><a class="details-link" href="{{ "/projects/" | relURL }}">Find a project team<span aria-hidden="true"> →</span></a></div></article>
+          <article class="card card--outlined"><div class="card-body"><p class="theme-tag">Grant-recipient network</p><h3>Swiss AI Members</h3><p>Members are recipients of Small or Large Grants, not a general staff directory. The roster below documents the official member network and affiliations.</p><a class="details-link" href="#member-directory">Browse the member roster<span aria-hidden="true"> ↓</span></a></div></article>
+          <article class="card card--outlined"><div class="card-body"><p class="theme-tag">Technical &amp; community support</p><h3>The right institutional contact</h3><p>Technical, community and programme teams enable the public research network. Operational contacts are coordinated through the responsible AI Centers and programme channels.</p><a class="details-link" href="{{ "/industry/" | relURL }}">Industry contact &amp; pathways<span aria-hidden="true"> →</span></a></div></article>
+        </div>
+      </div>
+    </section>
+    <section id="member-directory" class="section" aria-labelledby="member-heading">
+      <div class="container">
+        <div class="directory-heading">
+          <div><p class="label-text">Official roster · Swiss AI Members</p><h2 id="member-heading">Research expertise across the network.</h2><p>Names and affiliations are transcribed from the official members directory. Institution groups are labelled as published; individual lab affiliations and biographies should be supplied directly by the relevant institutions.</p></div>
+          <div class="directory-search"><label for="member-filter">Filter this directory</label><div class="search-field"><input id="member-filter" type="search" placeholder="Name or institution" autocomplete="off" aria-controls="member-results" aria-describedby="member-filter-help"><button type="button" class="search-reset" aria-label="Clear member search" hidden>×</button></div><p id="member-filter-help">Type to narrow the list. The full directory is available without JavaScript.</p></div>
+        </div>
+        <p id="member-results" class="sr-status" role="status" aria-live="polite"></p>
+        {{ range hugo.Data.members.groups }}
+          <div class="directory-group">
+            <h3 id="{{ printf "members-%s" (.label | anchorize) }}">Swiss AI Members {{ .label }}</h3>
+            <div class="member-grid">
+              {{ range .people }}<article class="member-record"><h4>{{ .name }}</h4><p>{{ .institution }}</p><span class="member-directory-marker" aria-hidden="true">SAI</span></article>{{ end }}
+            </div>
+          </div>
+        {{ end }}
+        <p class="member-empty" hidden>No members match this search. Try another name or institution.</p>
+        <div class="source-note"><p>For individual biography pages, institutional profiles and the latest updates, use the official directory. Member inclusion means a Small or Large Grant was received through the Swiss AI Initiative.</p><a class="button button--outlined" href="{{ site.Params.membersURL }}">Official member directory<span aria-hidden="true"> ↗</span></a></div>
+      </div>
+    </section>
+  {{ else if eq .Section "projects" }}
+    <section class="section section-wash" aria-labelledby="project-list-heading">
+      <div class="container"><h2 id="project-list-heading" class="visually-hidden">Selected Large Projects</h2><div class="project-grid">{{ range hugo.Data.projects.projects }}{{ partial "project-card.html" . }}{{ end }}</div></div>
+    </section>
+    <section class="section" aria-labelledby="ecosystem-heading">
+      <div class="container"><div class="split-layout">
+        <div class="split-content"><p class="label-text">Beyond the highlights</p><h2 id="ecosystem-heading">See the whole research ecosystem.</h2><p>The interactive map on the official website connects projects, institutions and methods across the first two Large Project Calls. Project nodes include teams, funding and allocated computational resources.</p><a class="button button--filled-dark mt-24" href="{{ site.Params.projectMapURL }}">Open the Project Map<span aria-hidden="true"> ↗</span></a></div>
+        <div class="split-media"><div class="card card--outlined doc-card"><p class="theme-tag">Read &amp; evaluate</p><h3>A public record of outputs</h3><p>Browse supported publications across foundation models, multilingualism, clinical AI, robotics, weather science and more.</p><a class="details-link" href="{{ "/publications/" | relURL }}">Visit the publications library<span aria-hidden="true"> →</span></a></div></div>
+      </div></div>
+    </section>
+  {{ else if eq .Section "collaboration" }}
+    <section class="section section-wash" aria-labelledby="relationships-heading">
+      <div class="container">
+        {{ partial "section-heading.html" (dict "id" "relationships-heading" "title" "Not every connection is the same." "intro" "A useful network should make the nature and evidence of each relationship clear.") }}
+        <div class="relationship-grid">
+          <div class="relationship"><h3>Initiative leadership</h3><p>The Swiss AI Initiative is the first initiative of the Swiss National AI Institute, a partnership between the ETH AI Center and the EPFL AI Center.</p></div>
+          <div class="relationship"><h3>Research collaboration</h3><p>Highlighted project teams credit academic institutions and investigators across Switzerland and internationally. Project pages link each team to its work.</p></div>
+          <div class="relationship"><h3>Member network</h3><p>In the directory, an institution may represent the home institution of a Swiss AI Member. A grant recipient is not an institutional partnership claim.</p></div>
+          <div class="relationship"><h3>Industry partnerships</h3><p>Industry programming, membership and strategic partnerships follow their own agreements. They are distinct from the academic collaborator and grant-recipient records.</p><a href="{{ "/industry/" | relURL }}">Industry pathways<span aria-hidden="true"> →</span></a></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="directory-heading"><div class="container">
+      {{ partial "section-heading.html" (dict "id" "directory-heading" "eyebrow" "Geographic directory" "title" "One research landscape. Many institutions." "intro" "Explore affiliations listed in the member roster or institutions credited on highlighted project pages, grouped by country. This is a geographic index of research connections, not a registry of legal partnerships.") }}
+      {{ range hugo.Data.institutions.groups }}
+      <section class="country-group" aria-labelledby="{{ .country | anchorize }}"><div class="country-heading"><h3 id="{{ .country | anchorize }}">{{ .country }}</h3><span class="count-tag">{{ len .institutions }} connections</span></div><p>{{ .blurb }}</p><div class="institution-grid">{{ range .institutions }}<div class="institution-record"><span class="institution-symbol" aria-hidden="true">◇</span><div><h4>{{ if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}</h4><p>{{ .region }}</p><span class="relation-label">{{ .relation }}</span></div></div>{{ end }}</div></section>
+      {{ end }}
+      <div class="card card--elevated map-card"><div class="card-body"><p class="eyebrow">Go deeper · official interactive map</p><h3>Nodes, projects, institutions and methods.</h3><p>Discover how Large Projects connect across the national ecosystem. The map lets you identify researchers working on related challenges and emerging flagship directions.</p><a class="button button--filled" href="{{ site.Params.projectMapURL }}">Open the Project Map<span aria-hidden="true"> ↗</span></a></div></div>
+      <div class="icain-note" id="icain"><p class="label-text">A wider international connection</p><h3>ICAIN</h3><p>The International Computation and AI Network (ICAIN) connects the Swiss AI Initiative with UN and other international organizations, academic institutions and researchers around the world, including those in underserved regions.</p></div>
+    </div></section>
+  {{ else if eq .Section "impact" }}
+    <section class="section-wash" aria-label="Impact stories"><div class="container impact-layout">
+      {{ range hugo.Data.impact.stories }}
+        <article id="{{ .slug }}" class="impact-story card"><span class="theme-tag">{{ .tag }}</span><div class="impact-story-heading"><h2>{{ .title }}</h2></div><p class="lead-text">{{ .description }}</p><div class="impact-evidence"><p class="eyebrow">Context &amp; evidence</p><p>{{ .evidence }}</p>{{ with .disclaimer }}<p class="editorial-note">{{ . }}</p>{{ end }}<a href="{{ .actionURL | relURL }}" class="details-link">{{ .actionLabel }}<span aria-hidden="true"> →</span></a></div></article>
+      {{ end }}
+    </div></section>
+    <section class="section" aria-labelledby="principle-heading"><div class="container intro-grid"><div><p class="label-text">How to read these stories</p><h2 id="principle-heading">Public investment returns value through many kinds of work.</h2></div><div class="flow-text"><p>Flagship models are one important public output — not the whole initiative. Clinical research, global-language benchmarks, education, robust infrastructure and practical industry exchange also make the work useful.</p><p>Project teams own the evidence for their specific results. Operational and event details should be confirmed by the responsible programme teams before publication.</p></div></div></section>
+  {{ else if eq .Section "events" }}
+    <section class="section-wash" aria-labelledby="event-list-heading"><div class="container"><h2 id="event-list-heading" class="visually-hidden">Events and open calls</h2><div class="event-grid">{{ range hugo.Data.events.events }}<article id="{{ .title | anchorize }}" class="event-card feature-card {{ if .featured }}featured-event{{ end }}"><p class="eyebrow">{{ .tag }}</p><h3>{{ .title }}</h3><div class="event-meta"><p class="mono-label">{{ .dateLabel }}</p><p>{{ .location }}</p></div><p>{{ .description }}</p><a class="details-link" href="{{ if .external }}{{ .url }}{{ else }}{{ .url | relURL }}{{ end }}">{{ .action }}<span aria-hidden="true"> {{ if .external }}↗{{ else }}→{{ end }}</span></a></article>{{ end }}</div></div></section>
+    <section class="section" aria-labelledby="community-heading"><div class="container"><div class="split-layout"><div class="split-content"><p class="label-text">Community reflections</p><h2 id="community-heading">The work of building together.</h2><p class="lead-text">The Open-Source LLM Builders Summit community dialogue explores what it will take to enable global collaboration.</p><a class="button button--outlined mt-24" href="https://www.swiss-ai.org/community-insights">Read the community insight<span aria-hidden="true"> ↗</span></a></div><div class="split-media"><div class="card quote-card"><blockquote>“Open science is not just a release. It is the people, dialogue and infrastructure that let others build on the work.”</blockquote><p class="compact-meta">Design-system sample copy — illustrative framing, not an official quotation.</p></div></div></div></div></section>
+  {{ end }}
+{{ end }}

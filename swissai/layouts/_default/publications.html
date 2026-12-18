@@ -1,0 +1,13 @@
+{{ define "main" }}
+  {{ partial "page-intro.html" . }}
+  <div class="container page-intro-body flow-text">{{ .Content }}</div>
+  <section class="section section-wash" aria-labelledby="library-heading"><div class="container">
+    <div class="directory-heading"><div><p class="label-text">Research evidence</p><h2 id="library-heading">A cross-section of supported work.</h2></div><div class="directory-search"><label for="publication-filter">Filter by title, author or theme</label><div class="search-field"><input id="publication-filter" type="search" placeholder="e.g. multilingual or robotics" autocomplete="off" aria-controls="publication-results" aria-describedby="publication-filter-help"><button type="button" class="search-reset" aria-label="Clear publication search" hidden>×</button></div><p id="publication-filter-help">The complete directory works without JavaScript.</p></div></div>
+    <p id="publication-results" class="sr-status" role="status" aria-live="polite"></p>
+    <div class="publication-list">
+      {{ range hugo.Data.publications.entries }}<article class="publication-record"><div class="publication-meta"><span class="theme-tag">{{ .theme }}</span><span class="mono-label">{{ .year }}{{ with .note }} · {{ . }}{{ end }}</span></div><div><h3>{{ .title }}</h3><p>{{ .authors }}</p>{{ with .paper }}<a class="details-link" href="{{ . }}">Read the publication on arXiv<span aria-hidden="true"> ↗</span></a>{{ end }}</div></article>{{ end }}
+    </div>
+    <p class="publication-empty" hidden>No publications match this search. Try another title, author or theme.</p>
+    <div class="source-note"><p>Each record above is transcribed from the official list of work supported by Small and Large Grants. Use the official directory for the complete, current list.</p><a class="button button--outlined" href="{{ site.Params.publicationsURL }}">Official publications page<span aria-hidden="true"> ↗</span></a></div>
+  </div></section>
+{{ end }}

@@ -1,0 +1,87 @@
+# Selected Large Projects from https://www.swiss-ai.org/swiss-ai-projects.
+# Descriptions are transcribed or tightly paraphrased from the official page.
+# status fields are editorial and should be refreshed with each release.
+projects:
+  - slug: apertus
+    title: Apertus
+    eyebrow: Flagship open language model
+    description: "The truly open LLM: open-source, multilingual models trained from scratch on 15 trillion tokens."
+    problem: "Make a frontier language model accessible for open, multilingual research and sovereign deployment."
+    output: "Training weights together with documented research methods, evaluation results and a technical report."
+    evidence: "“Apertus: Democratizing Open and Compliant LLMs for Global Language Environments”, arXiv:2509.14233 (2025)."
+    stage: Published research
+    leaders:
+      - { name: Imanol Schlag, institution: ETH Zurich }
+      - { name: Antoine Bosselut, institution: EPFL }
+      - { name: Martin Jaggi, institution: EPFL }
+    themes: [Language models, Multilingualism, Open science]
+    resources:
+      - { label: Read the technical report, url: "https://arxiv.org/abs/2509.14233" }
+      - { label: Apertus models on Hugging Face, url: "https://huggingface.co/swiss-ai" }
+      - { label: Project overview on swiss-ai.org, url: "https://www.swiss-ai.org/apertus" }
+  - slug: pedagogy
+    title: Integrating Pedagogy into LLMs
+    eyebrow: Learning & education
+    description: "Research into reliable, pedagogically sound LLM-based tutors for university-level engineering education in Switzerland."
+    problem: "Help engineering students learn with language models without compromising sound teaching practices."
+    output: "Research on educational use of LLMs and the integration of pedagogical principles into model-based tutors."
+    evidence: "Gerd Kortemeyer, “Tailoring Chatbots for Higher Education: Some Insights and Experiences”, arXiv:2409.06717, is listed in the grant-supported publications."
+    stage: Research in progress
+    leaders:
+      - { name: Mrinmaya Sachan, institution: ETH Zurich }
+      - { name: Gerd Kortemeyer, institution: ETH Zurich }
+      - { name: Tanja Käser, institution: EPFL }
+      - { name: P. Jermann, institution: EPFL }
+    themes: [Education, Language models, Human-centred AI]
+    resources: []
+  - slug: multimodal
+    title: Foundations of Multimodal Learning
+    eyebrow: Multimodal research
+    description: "Investigating the foundations of multimodal learning to tackle complex real-world problems."
+    problem: "Build learning systems that understand and reason across different data modalities."
+    output: "Foundational research on multimodal representations and learning across university and international research teams."
+    evidence: "Research across multimodal learning, video and vision representation is documented in the Initiative’s publications library."
+    stage: Research in progress
+    leaders:
+      - { name: Amir Zamir, institution: EPFL }
+      - { name: Lenka Zdeborova, institution: EPFL }
+      - { name: Siyu Tang, institution: ETH Zurich }
+      - { name: Andreas Krause, institution: ETH Zurich }
+      - { name: Francois Fleuret, institution: University of Geneva }
+      - { name: Saining Xie, institution: New York University }
+      - { name: Phillip Isola, institution: MIT }
+    themes: [Multimodal learning, Vision, Fundamentals]
+    resources:
+      - { label: Related video-representation research, url: "https://arxiv.org/abs/2510.24448" }
+  - slug: global-languages
+    title: Democratizing LLMs for Global Languages
+    eyebrow: Global language access
+    description: "Language models for underserved language communities through ethical data collection, multilingual training and culturally informed evaluation."
+    problem: "Ensure regional and cultural knowledge is represented and evaluated in multilingual language models."
+    output: "Multilingual model research, benchmarks and understanding of regionally grounded language comprehension."
+    evidence: "“INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge”, arXiv:2411.19799, and related multilingual research are listed among the supported publications."
+    stage: Published research and ongoing work
+    leaders:
+      - { name: Antoine Bosselut, institution: EPFL }
+      - { name: Martin Jaggi, institution: EPFL }
+      - { name: Imanol Schlag, institution: ETH Zurich }
+      - { name: Rico Sennrich, institution: University of Zurich }
+      - { name: Bryan Low, institution: National University of Singapore }
+      - { name: Colin Raffel, institution: University of Toronto & Vector Institute }
+    themes: [Multilingualism, Evaluation, Global languages]
+    resources:
+      - { label: Read the INCLUDE evaluation paper, url: "https://arxiv.org/abs/2411.19799" }
+  - slug: clintextualization
+    title: Clintextualization
+    eyebrow: Clinical AI
+    description: "A modular, multimodal, multilingual ecosystem of medical LLMs adaptable across diverse clinical environments through lightweight contextualization from the real world."
+    problem: "Adapt medical language models to diverse local clinical settings without rebuilding a model for every environment."
+    output: "Research toward modular methods for clinical contextualization across modalities and languages."
+    evidence: "The Large Projects page documents this as an active selected project; project-specific outputs should be linked by its research team."
+    stage: Research in progress
+    leaders:
+      - { name: Mary-Anne Hartley, institution: EPFL }
+      - { name: K. Keitel, institution: EPFL }
+      - { name: Menna El-Assady, institution: ETH Zurich }
+    themes: [Clinical AI, Multimodal learning, Multilingualism]
+    resources: []

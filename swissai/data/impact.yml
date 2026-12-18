@@ -1,0 +1,39 @@
+# Impact stories connect published research infrastructure and public activities.
+# Narrative framing should be reviewed by the relevant programme owners.
+stories:
+  - title: From public compute to open medical research
+    tag: Accessible research
+    slug: meditron
+    description: "Projects such as Meditron and MeditronFO demonstrate the initiative’s wider research story: public AI funding and Alps compute can support work returned to the research community."
+    evidence: "The ETH and EPFL AI Centers explicitly credit Swiss AI support for projects such as MeditronFO. Specific claims, releases and contacts belong to the responsible project teams."
+    disclaimer: "Editorial framing based on public initiative communications. Detailed project outcomes require confirmation before publication."
+    actionLabel: "Explore the research projects"
+    actionURL: "/projects/"
+    link: /impact/
+  - title: The SME Circle
+    tag: Industry adoption
+    slug: sme-circle
+    description: "A growing community helping Swiss small and medium-sized enterprises understand and use openly available frontier AI models, including Apertus."
+    evidence: "The Circle offers educational resources, research updates, online meet-ups, and meet-ups alongside AI+X Summit and AMLD."
+    disclaimer: ""
+    actionLabel: "Industry and SME pathways"
+    actionURL: "/industry/#sme-circle"
+    link: /industry/
+  - title: Swiss AI Industry Connect
+    tag: Academia × industry
+    slug: industry-connect
+    description: "A public-format industry event hosted by Swisscom that brings Swiss AI research and industrial application into the same room."
+    evidence: "An important showcase for connections between the initiative’s researchers, technical expertise and participating companies."
+    disclaimer: "Sample editorial copy. Confirmed dates, venue and programme must be supplied by the organizers."
+    actionLabel: "View event context"
+    actionURL: "/events/#swiss-ai-industry-connect"
+    link: /events/
+  - title: Connecting research beyond Switzerland
+    tag: International collaboration
+    slug: icain
+    description: "The International Computation and AI Network (ICAIN) connects the Swiss AI Initiative with international organizations, researchers and academic institutions."
+    evidence: "Its mission includes reaching organizations in underserved regions and widening access to AI computation and expertise."
+    disclaimer: ""
+    actionLabel: "Explore international collaboration"
+    actionURL: "/collaboration/#icain"
+    link: /collaboration/
