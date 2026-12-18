@@ -2,7 +2,7 @@
   <section class="hero hero-home" aria-labelledby="hero-heading">
     <div class="container">
       <div class="hero-content">
-        <p class="hero-wordmark apertus-logo" aria-hidden="true">SWISS-AI.ORG</p>
+
         <p class="label-text">The Swiss AI Initiative · Since December 2023</p>
         <h1 id="hero-heading">Open AI research.<br>Shared capability.</h1>
         <p class="lead-text">A nationwide, open-science effort building foundation models and public research infrastructure — connecting the people, projects and partnerships behind them.</p>
@@ -49,17 +49,17 @@
     </div>
   </section>
 
-  <section class="section section-wash" aria-labelledby="projects-heading">
+  <section class="section section-wash home-projects" aria-labelledby="projects-heading">
     <div class="container">
       {{ partial "section-heading.html" (dict "id" "projects-heading" "eyebrow" "Selected Large Projects" "title" "Ideas in. Open research out." "intro" "Behind every model and paper is a team solving a specific problem. Follow the research from its purpose to its people and its evidence.") }}
-      <div class="project-grid">
+      <div class="project-grid home-project-grid">
         {{ range hugo.Data.projects.projects }}{{ partial "project-card.html" . }}{{ end }}
       </div>
       <div class="section-footnote"><a class="button button--tonal" href="{{ "/projects/" | relURL }}">All project summaries</a></div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="impact-heading">
+  <section class="section home-impact" aria-labelledby="impact-heading">
     <div class="container">
       <div class="split-layout">
         <div class="split-content">

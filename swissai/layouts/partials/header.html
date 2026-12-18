@@ -1,4 +1,4 @@
-<header class="site-header">
+<header class="site-header{{ if .IsHome }} site-header--home{{ end }}">
   <div class="container">
     <div class="header-content">
       <a class="logo" href="{{ "/" | relURL }}" aria-label="Swiss AI Initiative home">
@@ -20,4 +20,9 @@
       </nav>
     </div>
   </div>
+  {{ if .IsHome }}
+    <div class="site-header-art">
+      <img src="{{ "/images/swiss-alpine-wireframe.jpeg" | relURL }}" alt="Illustrated Swiss Alpine peaks above a red network of connected Swiss crosses" width="1537" height="941" fetchpriority="high">
+    </div>
+  {{ end }}
 </header>

@@ -46,9 +46,10 @@ swissai/
 │   ├── _default/              # Base, home, section, single and dedicated layouts
 │   └── partials/              # Header, footer, page intros and reusable cards
 └── static/
-    ├── css/                   # Design-system sheets + pages.css for site-specific rules
+    ├── css/                   # Design-system sheets + pages.css and editorial.css
     ├── icons/                 # Design-system line-art SVGs
-    ├── images/logos/          # Add approved official logos here
+    ├── images/                # Supplied Alpine masthead artwork
+    │   └── logos/             # Add approved official logos here
     └── js/main.js             # Nav disclosure and optional directory filters
 ```
 
@@ -87,7 +88,7 @@ The library is a curated cross-section of the official, long publications list a
 
 ## Design system
 
-`static/css/` contains the repository’s core tokens, reset, base, typography, layout, component and utility sheets. `pages.css` is the last file loaded and holds only site-specific layouts and transitions, on top of existing tokens and classes. The participating `logo` and `apertus-logo` selectors override missing Apertus image references with Swiss AI text wordmarks.
+`static/css/` contains the repository’s core tokens, reset, base, typography, layout, component and utility sheets. `pages.css` holds site-specific layouts; `editorial.css` loads last and defines the minimal, high-contrast editorial presentation. Its dark teal surfaces are explicitly derived colors; the Apertus brand tokens, red interactive controls, and focus states remain unchanged. The homepage uses the supplied `static/images/swiss-alpine-wireframe.jpeg` as header artwork. The `logo` selectors override missing Apertus image references with readable Swiss AI text wordmarks.
 
 Supply official approved brand SVGs for the wordmark, institutional logos and partner logos in `static/images/logos/`. Current Swisscom and institutional branding are text treatments, not substitute or recreated official logos. CSS should use design tokens and preserve the measured accessible color pairings from the system.
 
